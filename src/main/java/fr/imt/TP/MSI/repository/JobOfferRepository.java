@@ -1,0 +1,9 @@
+package fr.imt.TP.MSI.repository;
+
+import fr.imt.TP.MSI.Entities.JobOffer;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.UUID;
+
+public interface JobOfferRepository extends JpaRepository<JobOffer, UUID> {
+}
